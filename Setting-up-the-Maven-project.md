@@ -41,7 +41,7 @@ By default, Maven set JRE to version 5.
 If you want to configure JRE with a major version, you have to change **pom.xml** adding this code.
     
     <build>
-		..
+		...
 		<plugins>
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
@@ -52,5 +52,6 @@ If you want to configure JRE with a major version, you have to change **pom.xml*
 					<target>1.6</target>
 				</configuration>
 			</plugin>
-                ...
-                </plugins>
+		...
+		</plugins>
+    </build>
