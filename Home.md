@@ -6,4 +6,4 @@ Welcome to the RTwUP wiki!
 
 1. [Creation of a Twitter account to use] (https://github.com/Dani7B/RTwUP/wiki/Creation-of-a-Twitter-account-to-use)
 1. [Setting up the Maven project] (https://github.com/Dani7B/RTwUP/wiki/Setting-up-the-Maven-project)
-1. Installing and setting node.js
+1. [Installing and setting Node.js](https://github.com/Dani7B/RTwUP/wiki/Installing-and-setting-Node.js)
