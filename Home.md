@@ -1,1 +1,8 @@
 Welcome to the RTwUP wiki!
+
+***
+
+## Procedure
+
+1. [Creation of a Twitter account to use] (https://github.com/Dani7B/RTwUP/wiki/Creation-of-a-Twitter-account-to-use)
+1. [Setting up the Maven project] (https://github.com/Dani7B/RTwUP/wiki/Setting-up-the-Maven-project)
