@@ -30,8 +30,27 @@ Then, like what you did before with the Twitter4J dependency, add the Storm depe
           <groupId>storm</groupId>   
           <artifactId>storm</artifactId>   
           <version>[0.7.2,)</version>    
-          <scope>test</scope>   
+          <scope>provided</scope>   
        </dependency>   
     </dependencies>   
 
 Refresh your project if required.
+
+## Set Java Version for compiling
+By default, Maven set JRE to version 5.  
+If you want to configure JRE with a major version, you have to change **pom.xml** adding this code.
+    
+    <build>
+		..
+		<plugins>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-compiler-plugin</artifactId>
+				<version>3.1</version>
+				<configuration>
+					<source>1.6</source>
+					<target>1.6</target>
+				</configuration>
+			</plugin>
+                ...
+                </plugins>
