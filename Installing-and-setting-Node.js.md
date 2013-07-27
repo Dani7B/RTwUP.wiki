@@ -8,3 +8,8 @@ These libraries are:
 * [express](http://expressjs.com/), a minimal and flexible node.js web application framework, providing a robust set of features for building single and multi-page, and hybrid web applications;
 * [socket.io](http://socket.io/), that aims to make realtime apps possible in every browser and mobile device, blurring the differences between the different transport mechanisms;
 * [node_redis](https://github.com/mranney/node_redis), a complete Redis client for Node.js.
+
+***
+
+## How to use Node.js in Eclipse
+It is possible to develop Node.js application using Eclipse as IDE. You can install [nodeclipse](http://www.nodeclipse.org/) plugin.
