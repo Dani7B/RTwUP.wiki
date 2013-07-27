@@ -55,3 +55,41 @@ If you want to configure JRE with a major version, you have to change **pom.xml*
 		...
 		</plugins>
     </build>
+
+***
+
+## Create JAR with dependencies
+By default, if the project's packaging is _jar_, command
+    mvn clean package
+create a jar file without dependencies included.  
+If you want to include dependencies in jar file, you have to change **pom.xml** adding this code.
+    <build>
+		...
+		<plugins>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-assembly-plugin</artifactId>
+				<version>2.4</version>
+				<configuration>
+					<descriptorRefs>
+						<descriptorRef>jar-with-dependencies</descriptorRef>
+					</descriptorRefs>
+				<archive>
+					<manifest>
+						<mainClass>storm.RtwupTopology</mainClass>
+					</manifest>
+				</archive>
+				</configuration>
+				<executions>
+					<execution>
+						<id>make-assembly</id>
+						<phase>package</phase>
+						<goals>
+							<goal>single</goal>
+						</goals>
+					</execution>
+				</executions>
+			</plugin>
+		...
+		</plugins>
+    </build>
