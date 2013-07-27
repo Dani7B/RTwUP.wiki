@@ -63,6 +63,7 @@ By default, if the project's packaging is _jar_, command
     mvn clean package
 create a jar file without dependencies included.  
 If you want to include dependencies in jar file, you have to change **pom.xml** adding this code.
+    
     <build>
 		...
 		<plugins>
