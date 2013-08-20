@@ -1,4 +1,5 @@
-Basically, you have to **grant access rights** to your account for the application. You have to go through this process only once, really, and never again. This being the case, you can skip this and the next step Go to https://dev.twitter.com/apps and login.   
+Basically, you have to **grant access rights** to your account for the application. You have to go through this process only once and never again. If you already did, you can skip these steps.
+* Go to https://dev.twitter.com/apps and login.   
 * Click on "Create an Application" and fill in the details: the application name, a short description and your application's publicly accessible home page (the git page, for instance) and hit the "Create your Twitter application" button. In Settings you can define the **type of access** your application needs (Read / Read and Write / Read, Write and Access direct messages).   
 * Create the **access token** (lower on the page) to obtain the _access token_ and _access token secret_.   
 
