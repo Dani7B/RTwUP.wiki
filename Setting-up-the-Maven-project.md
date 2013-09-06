@@ -97,4 +97,4 @@ If you want to include dependencies in jar file, you have to change **pom.xml** 
 		</plugins>
     </build>
 
-Note that to include Storm dependency files you need to set its scope to 'compile'
+Note that to include Storm dependency files you need to set its scope to 'compile'.
