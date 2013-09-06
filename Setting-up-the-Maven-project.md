@@ -39,8 +39,8 @@ Refresh your project if required.
 ***
 
 ## Set Java Version for compiling
-By default, Maven set JRE to version 5.  
-If you want to configure JRE with a major version, you have to change **pom.xml** adding this code.
+By default, Maven sets JRE to version 5.  
+If you want to configure JRE with a more recent version, you have to change **pom.xml** adding the following code:
     
     <build>
 		...
@@ -61,10 +61,10 @@ If you want to configure JRE with a major version, you have to change **pom.xml*
 ***
 
 ## Create JAR with dependencies
-By default, if the project's packaging is _jar_, command
+By default, if the project packaging is _jar_, command
     mvn clean package
-create a jar file without dependencies included.  
-If you want to include dependencies in jar file, you have to change **pom.xml** adding this code.
+will create a jar file without including the dependencies.  
+If you want to include dependencies in jar file, you have to change **pom.xml** adding this code:
     
     <build>
 		...
