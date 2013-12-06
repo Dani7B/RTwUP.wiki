@@ -4,7 +4,7 @@
 1. Start Storm topology (`storm jar RTwUP-jar-with-dependencies.jar storm.RtwupTopology`)
 
 
-If you want to run it locally for testing purposes:        
+If you want to run it locally for testing purposes:
  1. You should package it as an executable jar with dependencies   
  2. Set `production = false` in the config.properties   
  3. Execute it with the command ```java -jar target/RTwUP-jar-with-dependencies.jar src/test/resources/config.properties```
