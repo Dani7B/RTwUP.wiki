@@ -2,4 +2,9 @@
 1. Start Node.js server (`node server.js`)
 1. Open `index.html` page on your browser
 1. Start Storm topology (`storm jar RTwUP-jar-with-dependencies.jar storm.RtwupTopology`)
- 1. if packaged as executable jar: ```java -jar target/RTwUP-jar-with-dependencies.jar src/test/resources/config.properties```
+
+
+If you want to run it locally for testing purposes:        
+ 1. You should package it as an executable jar with dependencies   
+ 2. Set `production = false` in the config.properties   
+ 3. Execute it with the command ```java -jar target/RTwUP-jar-with-dependencies.jar src/test/resources/config.properties```
