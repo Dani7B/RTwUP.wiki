@@ -8,7 +8,7 @@ You can integrate the latest **Twitter4J** build easily by just including the fo
        <dependency>   
            <groupId>org.twitter4j</groupId>   
            <artifactId>twitter4j-stream</artifactId>   
-           <version>[3.0,)</version>   
+           <version>[4.0,)</version>   
        </dependency>   
        ...   
     </dependencies>
@@ -26,12 +26,12 @@ You should also integrate **Storm** in your Maven project. The first thing to do
 Then, like what you did before with the Twitter4J dependency, add the Storm dependency:
    
     <dependencies>   
-      <dependency>   
-          <groupId>storm</groupId>   
-          <artifactId>storm</artifactId>   
-          <version>[0.7.2,)</version>    
-          <scope>provided</scope>   
-       </dependency>   
+      <dependency>
+         <groupId>org.apache.storm</groupId>
+         <artifactId>storm-core</artifactId>
+         <version>2.3.0</version>
+         <scope>provided</scope>
+      </dependency>   
     </dependencies>   
 
 Refresh your project if required.
@@ -39,7 +39,7 @@ Refresh your project if required.
 ***
 
 ## Set Java Version for compiling
-By default, Maven sets JRE to version 5.  
+By default, Maven sets JRE to version 6.  
 If you want to configure JRE with a more recent version, you have to change **pom.xml** adding the following code:
     
     <build>
@@ -48,10 +48,10 @@ If you want to configure JRE with a more recent version, you have to change **po
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-compiler-plugin</artifactId>
-				<version>3.1</version>
+				<version>3.8.1</version>
 				<configuration>
-					<source>1.6</source>
-					<target>1.6</target>
+					<source>1.8</source>
+					<target>1.8</target>
 				</configuration>
 			</plugin>
 		...
